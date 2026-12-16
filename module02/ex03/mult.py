@@ -3,7 +3,7 @@ enterednum1 =  int(input("Enter the first number: \n"))
 enterednum2 =  int(input("Enter the second number: \n"))
 
 result = enterednum1 * enterednum2
-print (f"{enterednum1} x {enterednum2} = {enterednum1 * enterednum2}")
+print (f"{enterednum1} x {enterednum2} = {result}")
 if(result > 0) :
     print("The result is positive.")
 elif(result < 0) :
