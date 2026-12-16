@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
 
 password = "Python is awesome"
-interedpass 
+entered_password = input()
+
+if password == intered_password : 
+    print("ACCESS GRANTED")
+else :
+    print("ACCESS DENIED")
