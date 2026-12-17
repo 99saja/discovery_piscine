@@ -4,5 +4,4 @@ import sys
 if len(sys.argv) -1 == 0 : 
     print("none")
 else :
-    upcase = sys.argv
-    print(upcase.upper()) 
+    print(sys.argv[1].upper()) 
