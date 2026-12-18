@@ -2,7 +2,7 @@
 
 import sys
 import re
-if len(sys.argv) == 1 :
+if len(sys.argv) != 2 :
 	print("none")
 else :
 	word = re.findall(r"z", sys.argv[1])
