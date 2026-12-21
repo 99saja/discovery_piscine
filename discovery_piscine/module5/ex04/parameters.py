@@ -6,6 +6,4 @@ import sys
 #The first element: the name of the program.
 #The following elements: The values entered by the user.
 
-count = len(sys.argv) - 1
-
 print (f"Number of parameters: {len(sys.argv) - 1}", end=".\n")
