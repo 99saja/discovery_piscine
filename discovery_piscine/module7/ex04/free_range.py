@@ -11,3 +11,4 @@ else :
 	else :
 		print("none")
 
+#range(start, stop, step)
