@@ -5,7 +5,7 @@ import re
 if len(sys.argv) != 2 :
 	print("none")
 else :
-	word = re.findall(r"z", sys.argv[1])
+	word = re.findall("z", sys.argv[1])
 	if not word :
 		print("none")
 	else :
