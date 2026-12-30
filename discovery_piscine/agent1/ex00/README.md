@@ -1,8 +1,9 @@
-# README.md — Exercise 00: Follow the Rules
+# README.md
 
 ## System Prompt Observations
 
-This exercise compares two ways of asking an AI to summarize a candidate: using only a user prompt (Test A) and using a separate system prompt with clear instructions (Test B).
+This exercise compares two ways of asking an AI to summarize a candidate: using only a user prompt (Test A) and using a separate system prompt with clear i— Exercise 01: Format as a Constraint
+nstructions (Test B).
 
 ### Test A — Everything in One Message
 
